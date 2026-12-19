@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>netstandard2.1;net8.0</TargetFrameworks>
+    <LangVersion>12.0</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackageId>Sendified</PackageId>
+    <Version>1.0.0</Version>
+    <PackageProjectUrl>https://www.sendified.com/docs</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/ingreio/sendified-dotnet</RepositoryUrl>
+    <Authors>Ingreio</Authors>
+    <Description>Sendified email, push, message history, and webhook verification SDK.</Description>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+    <None Include="../../LICENSE" Pack="true" PackagePath="/" />
+    <PackageReference Include="System.Text.Json" Version="8.0.6" Condition="'$(TargetFramework)' == 'netstandard2.1'" />
+  </ItemGroup>
+</Project>
